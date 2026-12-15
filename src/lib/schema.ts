@@ -143,7 +143,7 @@ export function blogPostingSchema(post: BlogPost) {
       logo: { '@type': 'ImageObject', url: absUrl('/apple-touch-icon.png') },
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': absUrl(`/blog/${post.slug}`) },
-    image: DEFAULT_OG_IMAGE,
+    image: post.heroImage ? absUrl(`/images/${post.heroImage.name}-1200.webp`) : DEFAULT_OG_IMAGE,
     keywords: post.tags.join(', '),
   }
 }
