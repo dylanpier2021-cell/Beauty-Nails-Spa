@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import type { BlogPost as BlogPostType } from '@/data/types'
 import { getRelatedPosts } from '@/data/blog'
 import type { BreadcrumbItem } from '@/lib/seo'
+import { absUrl } from '@/lib/seo'
 import { blogPostingSchema, breadcrumbSchema } from '@/lib/schema'
 import { Seo } from '@/components/Seo'
 import { JsonLd } from '@/components/JsonLd'
@@ -23,10 +24,11 @@ export function BlogPost({ post }: { post: BlogPostType }) {
     { name: 'Blog', path: '/blog' },
     { name: post.title, path },
   ]
+  const ogImage = post.heroImage ? absUrl(`/images/${post.heroImage.name}-1200.webp`) : undefined
 
   return (
     <>
-      <Seo title={post.metaTitle} description={post.description} path={path} type="article">
+      <Seo title={post.metaTitle} description={post.description} path={path} type="article" image={ogImage}>
         <meta property="article:published_time" content={post.date} />
         <meta property="article:author" content={post.author} />
         {post.tags.map((tag) => (
@@ -66,6 +68,17 @@ export function BlogPost({ post }: { post: BlogPostType }) {
 
       <Section>
         <Container className="max-w-3xl">
+          {post.heroImage && (
+            <img
+              src={`/images/${post.heroImage.name}-1200.webp`}
+              srcSet={`/images/${post.heroImage.name}-800.webp 800w, /images/${post.heroImage.name}-1200.webp 1200w`}
+              sizes="(min-width: 768px) 768px, 100vw"
+              alt={post.heroImage.alt}
+              width={1200}
+              height={630}
+              className="mb-10 w-full rounded-2xl border border-border shadow-card"
+            />
+          )}
           <article>
             <BlogContent blocks={post.body} />
           </article>

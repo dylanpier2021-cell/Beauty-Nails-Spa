@@ -129,6 +129,12 @@ export interface BlogPost {
   /** <meta description>, 140-160 chars. */
   description: string
   excerpt: string
+  /**
+   * Optional featured image shown as a banner at the top of the post and used
+   * as the social/og:image. `name` is the base of /images/<name>-<w>.webp;
+   * widths 800 and 1200 are expected. `alt` describes the image.
+   */
+  heroImage?: { name: string; alt: string }
   /** ISO date, e.g. "2026-05-12". */
   date: string
   /** Friendly date, e.g. "May 12, 2026". */
