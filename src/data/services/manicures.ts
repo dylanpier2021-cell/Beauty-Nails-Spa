@@ -329,10 +329,10 @@ export const manicureServices: Service[] = [
       "Soft baby pink finish on a child's neatly shaped nails",
     ],
     images: [
-      { name: "manicure-kids", alt: "A child's fingernails painted in a cheerful color at the salon" },
       { name: "nails-08", alt: "Playful rainbow tip nails with a glossy coat, a fun look kids love" },
+      { name: "alt-design-04", alt: "Playful pastel nails with fun charms and bows" },
       { name: "nails-23", alt: "Pink and yellow flower nails with sparkling accents" },
-      { name: "nails-15", alt: "Festive confetti nail art with soft floral accents" },
+      { name: "nails-15", alt: "Festive confetti nail art with soft floral accents" }
     ],
     faqs: [
       {
