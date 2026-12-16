@@ -53,7 +53,7 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Luxury Nail Salon in Champaign | Beauty Nail Spa"
+        title="Luxury Nail Salon in Champaign | Beauty Nails Spa"
         description="Beauty Nails Spa is Champaign County's premier luxury nail salon. Gel and dip manicures, spa pedicures, acrylic and nail art with sterilized tools. Book today."
         path="/"
       />
