@@ -5,7 +5,7 @@ export const locationsB: Location[] = [
     slug: "nail-salon-rantoul",
     city: "Rantoul",
     cityState: "Rantoul, IL",
-    title: "Nail Salon Near Rantoul, IL | Beauty Nails Spa",
+    title: "Nail Salon in Rantoul",
     description: "Beauty Nails Spa is about 20 minutes south of Rantoul, IL. Luxury manicures, pedicures, gel, acrylic, and dip with 100% sterilized tools. Call (217) 398-1898.",
     tagline: "Rantoul's destination for luxury nails, just 15 miles south on I-57.",
     intro: [
@@ -48,14 +48,14 @@ export const locationsB: Location[] = [
         a: "Beauty Nails Spa is widely regarded as Champaign County's premier luxury nail salon, and Rantoul residents regularly make us their go-to destination. The short drive on I-57 puts you at a level of quality and consistency that is hard to match anywhere closer to home.",
       },
     ],
-    nearbyAreas: ["nail-salon-champaign", "nail-salon-st-joseph", "nail-salon-urbana"],
+    nearbyAreas: ["nail-salon-st-joseph", "nail-salon-urbana"],
   },
 
   {
     slug: "nail-salon-st-joseph",
     city: "St. Joseph",
     cityState: "St. Joseph, IL",
-    title: "Nail Salon Near St. Joseph, IL | Beauty Nails Spa",
+    title: "Nail Salon in St. Joseph",
     description: "Beauty Nails Spa is about 15 minutes west of St. Joseph, IL. Gel, dip, acrylic, spa pedicures, and more with sterilized tools and premium products. Call (217) 398-1898.",
     tagline: "St. Joseph's favorite nail studio is just 10 miles west on University Avenue.",
     intro: [
@@ -98,14 +98,14 @@ export const locationsB: Location[] = [
         a: "Walk-ins are always welcome based on availability. That said, guests coming from St. Joseph often prefer to book a time slot so the trip is guaranteed. You can call us at (217) 398-1898 or reserve online, especially on Friday afternoons and Saturdays when we tend to fill up.",
       },
     ],
-    nearbyAreas: ["nail-salon-urbana", "nail-salon-champaign", "nail-salon-philo"],
+    nearbyAreas: ["nail-salon-urbana", "nail-salon-philo"],
   },
 
   {
     slug: "nail-salon-tolono",
     city: "Tolono",
     cityState: "Tolono, IL",
-    title: "Nail Salon Near Tolono, IL | Beauty Nails Spa",
+    title: "Nail Salon in Tolono",
     description: "Beauty Nails Spa is about 15 to 20 minutes north of Tolono, IL. Luxury pedicures, gel nails, dip powder, and acrylic with fully sterilized tools. Call (217) 398-1898.",
     tagline: "Tolono's go-to luxury nail experience, just 10 miles north in Champaign.",
     intro: [
@@ -148,14 +148,14 @@ export const locationsB: Location[] = [
         a: "We are open Monday through Saturday 9:30 AM to 7:00 PM and Sunday 11:00 AM to 5:00 PM. Walk-ins are welcome whenever seats are available. Guests from Tolono often call ahead to (217) 398-1898 or book online to lock in a specific time, especially on weekends.",
       },
     ],
-    nearbyAreas: ["nail-salon-savoy", "nail-salon-champaign", "nail-salon-philo"],
+    nearbyAreas: ["nail-salon-savoy", "nail-salon-philo"],
   },
 
   {
     slug: "nail-salon-monticello",
     city: "Monticello",
     cityState: "Monticello, IL",
-    title: "Nail Salon Near Monticello, IL | Beauty Nails Spa",
+    title: "Nail Salon in Monticello",
     description: "Beauty Nails Spa is about 25 to 30 minutes east of Monticello, IL. Luxury nails, gel, dip, acrylic, and spa pedicures with sterilized tools. Call (217) 398-1898.",
     tagline: "Monticello's luxury nail destination, just 22 miles east on Interstate 72.",
     intro: [
@@ -198,6 +198,6 @@ export const locationsB: Location[] = [
         a: "Absolutely. We accommodate small groups and can plan a visit for a wedding party, a birthday celebration, or a group day out. The best approach is to call us at (217) 398-1898 a few days in advance so we can prepare enough chairs and time to give everyone the full experience.",
       },
     ],
-    nearbyAreas: ["nail-salon-mahomet", "nail-salon-champaign", "nail-salon-savoy"],
+    nearbyAreas: ["nail-salon-mahomet", "nail-salon-savoy"],
   },
 ]
