@@ -2,63 +2,10 @@ import type { Location } from "../types"
 
 export const locationsA: Location[] = [
   {
-    slug: "nail-salon-champaign",
-    city: "Champaign",
-    cityState: "Champaign, IL",
-    title: "Nail Salon in Champaign, IL | Beauty Nails Spa",
-    description: "Beauty Nails Spa is Champaign's premier luxury nail salon at 706 W Marketview Dr near Market Place Mall. Sterilized tools, premium products, caring techs. Call (217) 398-1898.",
-    tagline: "Champaign County's Premier Luxury Nail Salon, right in your neighborhood.",
-    intro: [
-      "Beauty Nails Spa is proud to call Champaign home. We are tucked into Suite A at 706 W Marketview Drive, right in the heart of the Marketview and Prospect Avenue shopping district, steps from Market Place Mall and just off Interstate 74. Whether you are coming from north Champaign, the Neil Street corridor, or crossing over from a quick errand run, we are one of the easiest stops in the area, with plenty of free parking right at the door.",
-      "Owner Hannah and her team have been serving Champaign neighbors for over a decade, and the reason guests keep coming back is simple: every tool is sterilized between every single client, the products we use are premium and long-lasting, and the atmosphere is genuinely calm and spotless. Book a [spa pedicure](/pedicure-spa) for a full afternoon treat, or drop in for a quick gel refresh. Either way, you will feel the difference.",
-    ],
-    distance: "We are located in Champaign at 706 W Marketview Dr, Ste A, with free on-site parking and quick access from all directions.",
-    landmarks: "Find us in the Marketview Drive and Prospect Avenue shopping corridor of north Champaign, directly adjacent to Market Place Mall. From Interstate 74, take the Prospect Avenue exit and head north a short distance, then turn onto Marketview Drive. We are in Suite A of the building at 706 W Marketview Dr, with a parking lot right in front. The Round Barn Centre and the Schnucks grocery anchor are both within a short walk.",
-    whyLocals: [
-      "Centrally located in the Marketview and Prospect shopping district with free on-site parking",
-      "Open Monday through Saturday 9:30 AM to 7:00 PM and Sunday 11:00 AM to 5:00 PM for flexible scheduling",
-      "Every implement sterilized between clients, so you never share tools",
-      "Premium gel, dip and acrylic products chosen for true long-lasting wear",
-      "Friendly, detail-oriented techs who match the design you bring in, every time",
-    ],
-    servicesIntro: "What our Champaign guests reach for most:",
-    popularServices: [
-      "manicure-gel",
-      "pedicure-spa",
-      "acrylic-nails",
-      "dip-powder-nails",
-      "nail-art",
-    ],
-    faqs: [
-      {
-        q: "Is there parking at Beauty Nails Spa in Champaign?",
-        a: "Yes. We have a dedicated free parking lot right in front of Suite A at 706 W Marketview Dr. You will never need to hunt for a spot.",
-      },
-      {
-        q: "What are your hours at the Champaign location?",
-        a: "We are open Monday through Saturday from 9:30 AM to 7:00 PM and Sunday from 11:00 AM to 5:00 PM. Call us at (217) 398-1898 if you need to confirm availability for a same-day visit.",
-      },
-      {
-        q: "Do you accept walk-ins in Champaign?",
-        a: "Walk-ins are always welcome, and we do our best to seat you quickly. Saturdays and the hours around lunch tend to be our busiest, so calling ahead to (217) 398-1898 guarantees you the time slot you want.",
-      },
-      {
-        q: "How do I find you off Interstate 74?",
-        a: "Take the Prospect Avenue exit from I-74, head north briefly, then turn onto Marketview Drive. We are at 706 W Marketview Dr, Ste A, right in the shopping corridor near Market Place Mall. The whole drive from the highway is under five minutes.",
-      },
-    ],
-    nearbyAreas: [
-      "nail-salon-urbana",
-      "nail-salon-savoy",
-      "nail-salon-mahomet",
-    ],
-  },
-
-  {
     slug: "nail-salon-urbana",
     city: "Urbana",
     cityState: "Urbana, IL",
-    title: "Nail Salon Near Urbana, IL | Beauty Nails Spa",
+    title: "Nail Salon in Urbana",
     description: "Beauty Nails Spa is a short drive from Urbana, IL. Luxury manicures, pedicures, gel and acrylic with sterilized tools and caring techs. Call (217) 398-1898.",
     tagline: "Your luxury nail studio, minutes from downtown Urbana.",
     intro: [
@@ -96,7 +43,6 @@ export const locationsA: Location[] = [
       },
     ],
     nearbyAreas: [
-      "nail-salon-champaign",
       "nail-salon-savoy",
       "nail-salon-st-joseph",
     ],
@@ -106,7 +52,7 @@ export const locationsA: Location[] = [
     slug: "nail-salon-savoy",
     city: "Savoy",
     cityState: "Savoy, IL",
-    title: "Nail Salon Near Savoy, IL | Beauty Nails Spa",
+    title: "Nail Salon in Savoy",
     description: "Beauty Nails Spa is just minutes north of Savoy, IL via Neil Street. Luxury nails, gel, dip and pedicures with sterilized tools. Open 7 days. Call (217) 398-1898.",
     tagline: "Savoy's favorite nail escape, a short ride up Neil Street.",
     intro: [
@@ -150,7 +96,6 @@ export const locationsA: Location[] = [
       },
     ],
     nearbyAreas: [
-      "nail-salon-champaign",
       "nail-salon-tolono",
       "nail-salon-urbana",
     ],
@@ -160,7 +105,7 @@ export const locationsA: Location[] = [
     slug: "nail-salon-philo",
     city: "Philo",
     cityState: "Philo, IL",
-    title: "Nail Salon Near Philo, IL | Beauty Nails Spa",
+    title: "Nail Salon in Philo",
     description: "Beauty Nails Spa serves Philo, IL residents with luxury manicures, pedicures, gel and acrylic nails. About 15 minutes north via Philo Road. Call (217) 398-1898.",
     tagline: "Small-town comfort, big-city nail care, 15 minutes from Philo.",
     intro: [
@@ -213,7 +158,7 @@ export const locationsA: Location[] = [
     slug: "nail-salon-mahomet",
     city: "Mahomet",
     cityState: "Mahomet, IL",
-    title: "Nail Salon Near Mahomet, IL | Beauty Nails Spa",
+    title: "Nail Salon in Mahomet",
     description: "Beauty Nails Spa is 15 to 20 minutes from Mahomet, IL via I-74 east. Luxury nails, gel, dip, acrylics and pedicures with sterilized tools. Call (217) 398-1898.",
     tagline: "Mahomet's gateway to luxury nail care, one I-74 exit away.",
     intro: [
@@ -257,7 +202,6 @@ export const locationsA: Location[] = [
       },
     ],
     nearbyAreas: [
-      "nail-salon-champaign",
       "nail-salon-savoy",
       "nail-salon-monticello",
     ],

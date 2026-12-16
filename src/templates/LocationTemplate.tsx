@@ -25,8 +25,7 @@ export function LocationTemplate({ location }: { location: Location }) {
   const path = `/${location.slug}`
   const popular = getRelatedServices(location.popularServices)
   const nearby = getNearbyLocations(location.nearbyAreas)
-  const isHome = location.city === 'Champaign'
-  const h1 = isHome ? 'Nail Salon in Champaign, IL' : `Nail Salon Near ${location.city}, IL`
+  const h1 = `Nail Salon in ${location.city}`
 
   const breadcrumbs: BreadcrumbItem[] = [
     { name: 'Home', path: '/' },
@@ -35,7 +34,7 @@ export function LocationTemplate({ location }: { location: Location }) {
 
   return (
     <>
-      <Seo title={location.title} description={location.description} path={path} />
+      <Seo title={h1} description={location.description} path={path} />
       <JsonLd
         data={[
           breadcrumbSchema(breadcrumbs),

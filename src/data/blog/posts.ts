@@ -651,7 +651,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ready to try it? [Book online](/book) or call us at (217) 398-1898. Walk-ins are always welcome at our [Champaign nail salon](/nail-salon-champaign) at 706 W Marketview Dr."
+        text: "Ready to try it? [Book online](/book) or call us at (217) 398-1898. Walk-ins are always welcome at our [Champaign nail salon](/) at 706 W Marketview Dr."
       }
     ],
     related: [
@@ -785,7 +785,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If your set is thicker than usual, or you would simply rather have it done for you, the team at our [Champaign nail salon](/nail-salon-champaign) can handle [removal](/nail-removal) and get your nails ready for whatever comes next. [Book a visit](/book) whenever you are ready."
+        text: "If your set is thicker than usual, or you would simply rather have it done for you, the team at our [Champaign nail salon](/) can handle [removal](/nail-removal) and get your nails ready for whatever comes next. [Book a visit](/book) whenever you are ready."
       }
     ],
     related: [
@@ -824,7 +824,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Every single design sits on top of a base service, and that base actually makes up most of your bill. Here is what the published menu looks like at our [Champaign nail salon](/nail-salon-champaign)."
+        text: "Every single design sits on top of a base service, and that base actually makes up most of your bill. Here is what the published menu looks like at our [Champaign nail salon](/)."
       },
       {
         type: "ul",
@@ -1371,7 +1371,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Yes. Beauty Nails Spa offers [custom nail art in Champaign](/nail-salon-champaign). Bring reference pictures and talk through the design you want with your nail technician."
+        text: "Yes. Beauty Nails Spa offers [custom nail art in Champaign](/). Bring reference pictures and talk through the design you want with your nail technician."
       },
       {
         type: "h3",
