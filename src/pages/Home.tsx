@@ -67,11 +67,10 @@ export default function Home() {
         <HeroDecor />
         <Container className="relative grid items-center gap-10 py-12 sm:py-14 lg:min-h-[36rem] lg:grid-cols-2 lg:gap-8 lg:py-20">
           <div className="lg:pr-10">
-            <span className="eyebrow">{business.tagline}</span>
-            <h1 className="mt-5 text-balance font-serif text-[2.6rem] leading-[1.08] sm:text-5xl lg:text-[3.6rem]">
-              Beautiful Nails,
+            <h1 className="text-balance font-serif text-[2.6rem] leading-[1.08] sm:text-5xl lg:text-[3.6rem]">
+              Luxury Nail Salon
               <span className="mt-1 block bg-gold-text bg-clip-text font-normal italic text-transparent">
-                Crafted With Confidence
+                in Champaign County
               </span>
               <meta name="google-site-verification" content="xBBAzszFmSbRPq2OUBLji0MFk286G-QgN6rWuJEF1fo" />
             </h1>
