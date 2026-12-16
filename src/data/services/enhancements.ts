@@ -173,7 +173,7 @@ export const enhancementServices: Service[] = [
       "Natural-length acrylic overlay in clear gel, showing off the nail shape without color"
     ],
     images: [
-      { name: "acrylic-fullset", alt: "Freshly sculpted acrylic full set shaped to a glossy finish" },
+      { name: "nails-10", alt: "Long coffin set with blue French tips and a glossy finish" },
       { name: "nails-09", alt: "Long white coffin acrylic set with a smooth, polished finish" },
       { name: "nails-18", alt: "Coral and orange ombre coffin acrylic nails" },
       { name: "nails-02", alt: "Black and gold glitter coffin acrylics with crystal accents" }
@@ -271,7 +271,7 @@ export const enhancementServices: Service[] = [
       "Gel X stiletto tips featuring a foil chrome powder finish in rose gold"
     ],
     images: [
-      { name: "gel-x", alt: "Lightweight Gel X extensions with a glossy, natural-looking finish" },
+      { name: "nails-17", alt: "Almond extensions with black and gold tips and a high-gloss finish" },
       { name: "nails-18", alt: "Coral and orange ombre coffin Gel X nails" },
       { name: "nails-09", alt: "Long white coffin Gel X extensions with a high-gloss finish" },
       { name: "nails-12", alt: "Warm coral Gel X nails with a smooth, glossy coat" }
@@ -365,7 +365,7 @@ export const enhancementServices: Service[] = [
       "Rich chocolate brown dip powder on short almond nails, cozy fall look"
     ],
     images: [
-      { name: "dip-powder", alt: "Dip powder manicure in a soft, natural shade with a glossy finish" },
+      { name: "nails-19", alt: "Bright red short nails with a smooth, chip-resistant finish" },
       { name: "nails-16", alt: "Natural nude nails with a clean, durable dip powder look" },
       { name: "nails-13", alt: "Rich burgundy nails with a durable, high-shine finish" },
       { name: "nails-04", alt: "Nude pink nails with subtle detailing" }
@@ -555,7 +555,7 @@ export const enhancementServices: Service[] = [
       "Fill-in on long coffin nails reshaped and recolored in a classic white gel"
     ],
     images: [
-      { name: "acrylic-fillin", alt: "A nail technician filling in new growth on an acrylic set" },
+      { name: "nails-14", alt: "Long coffin nails with bright, bold custom nail art" },
       { name: "nails-09", alt: "Long white coffin acrylic set looking fresh after a fill-in" },
       { name: "nails-18", alt: "Coral ombre coffin set kept neat with a regular fill-in" },
       { name: "nails-02", alt: "Bold acrylic set refreshed at a fill-in appointment" }
@@ -735,7 +735,7 @@ export const enhancementServices: Service[] = [
       "Gel removal complete on short oval nails, ready for a fresh gel manicure"
     ],
     images: [
-      { name: "nail-removal", alt: "Healthy natural nails after a gentle soak-off removal" },
+      { name: "nails-05", alt: "Short, natural nails with a clean French finish" },
       { name: "nails-16", alt: "Natural nude nails in clean, healthy condition after removal" },
       { name: "nails-04", alt: "Soft nude nails ready for a fresh service after removal" },
       { name: "nails-07", alt: "Clean, polished natural nails after a careful removal" }

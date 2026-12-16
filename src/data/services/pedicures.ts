@@ -73,10 +73,10 @@ export const pedicureServices: Service[] = [
       "Cobalt blue on short toes, bold and fresh for a warm Champaign summer weekend"
     ],
     images: [
-      { name: "pedicure-closeup", alt: "Clean classic pedicure with freshly polished toes in a spa chair" },
-      { name: "nails-03", alt: "Detailed pedicure with custom nail art on the toes" },
+      { name: "nails-03", alt: "Detailed pedicure with polished toes and custom nail art" },
       { name: "salon-pedicure", alt: "Comfortable pedicure chairs at Beauty Nails Spa in Champaign" },
-      { name: "pedicure-spa", alt: "Smooth, freshly cared-for feet after a relaxing pedicure" }
+      { name: "salon-wall", alt: "Wall of nail polish colors inside Beauty Nails Spa" },
+      { name: "salon-stations", alt: "Clean, modern manicure stations inside Beauty Nails Spa" }
     ],
     faqs: [
       {
@@ -164,10 +164,10 @@ export const pedicureServices: Service[] = [
       "Glitter gradient gel on toes, clear base fading into rose gold shimmer at the tip"
     ],
     images: [
-      { name: "pedicure-gel", alt: "Glossy gel pedicure with chip-resistant color on the toes" },
-      { name: "nails-03", alt: "Detailed pedicure with custom nail art on the toes" },
+      { name: "nails-03", alt: "Detailed pedicure with polished toes and custom nail art" },
       { name: "salon-pedicure", alt: "Comfortable pedicure chairs at Beauty Nails Spa in Champaign" },
-      { name: "pedicure-closeup", alt: "Freshly polished toes after a pedicure" }
+      { name: "salon-wall", alt: "Wall of nail polish colors inside Beauty Nails Spa" },
+      { name: "salon-stations", alt: "Clean, modern manicure stations inside Beauty Nails Spa" }
     ],
     faqs: [
       {
@@ -274,10 +274,10 @@ export const pedicureServices: Service[] = [
       "Sage green gel on toes after a Herbal Pedicure upgrade, finished with a matte topcoat"
     ],
     images: [
-      { name: "pedicure-spa", alt: "Relaxing spa pedicure with a soothing foot treatment" },
-      { name: "nails-03", alt: "Detailed pedicure with custom nail art on the toes" },
       { name: "salon-pedicure", alt: "Comfortable pedicure chairs at Beauty Nails Spa in Champaign" },
-      { name: "pedicure-deluxe", alt: "Smooth, hydrated feet after a restorative spa pedicure" }
+      { name: "nails-03", alt: "Detailed pedicure with polished toes and custom nail art" },
+      { name: "salon-wall", alt: "Wall of nail polish colors inside Beauty Nails Spa" },
+      { name: "salon-stations", alt: "Clean, modern manicure stations inside Beauty Nails Spa" }
     ],
     faqs: [
       {
@@ -381,10 +381,10 @@ export const pedicureServices: Service[] = [
       "French tip on longer nails following the Volcano Spa, heel close-up shows the callus reduction result after one visit"
     ],
     images: [
-      { name: "pedicure-deluxe", alt: "Indulgent deluxe pedicure with a hot stone and masque treatment" },
-      { name: "nails-03", alt: "Detailed pedicure with custom nail art on the toes" },
       { name: "salon-pedicure", alt: "Comfortable pedicure chairs at Beauty Nails Spa in Champaign" },
-      { name: "pedicure-spa", alt: "Softened, well-cared-for feet after a deluxe pedicure" }
+      { name: "nails-03", alt: "Detailed pedicure with polished toes and custom nail art" },
+      { name: "salon-wall", alt: "Wall of nail polish colors inside Beauty Nails Spa" },
+      { name: "salon-stations", alt: "Clean, modern manicure stations inside Beauty Nails Spa" }
     ],
     faqs: [
       {
@@ -470,10 +470,10 @@ export const pedicureServices: Service[] = [
       "Holographic silver on toes, a popular pick among kids who love sparkle"
     ],
     images: [
-      { name: "pedicure-kids", alt: "A child's toenails painted in a bright, cheerful color" },
-      { name: "nails-08", alt: "Playful rainbow tip color, a fun look kids love" },
       { name: "salon-pedicure", alt: "Comfortable pedicure chairs at Beauty Nails Spa in Champaign" },
-      { name: "pedicure-closeup", alt: "Neatly polished toes after a gentle pedicure" }
+      { name: "nails-03", alt: "Detailed pedicure with polished toes and custom nail art" },
+      { name: "salon-wall", alt: "Wall of nail polish colors inside Beauty Nails Spa" },
+      { name: "salon-stations", alt: "Clean, modern manicure stations inside Beauty Nails Spa" }
     ],
     faqs: [
       {
@@ -559,10 +559,10 @@ export const pedicureServices: Service[] = [
       "Soft, pale heel with a fresh coat of dusty rose polish after a combined callus treatment and classic pedicure"
     ],
     images: [
-      { name: "callus-treatment", alt: "Professional callus smoothing on a heel for soft, comfortable feet" },
-      { name: "pedicure-closeup", alt: "Smooth, freshly cared-for feet after callus treatment and a pedicure" },
+      { name: "nails-03", alt: "Detailed pedicure with polished toes and custom nail art" },
       { name: "salon-pedicure", alt: "Comfortable pedicure chairs at Beauty Nails Spa in Champaign" },
-      { name: "nails-03", alt: "Detailed pedicure with polished toes" }
+      { name: "salon-wall", alt: "Wall of nail polish colors inside Beauty Nails Spa" },
+      { name: "salon-stations", alt: "Clean, modern manicure stations inside Beauty Nails Spa" }
     ],
     faqs: [
       {
