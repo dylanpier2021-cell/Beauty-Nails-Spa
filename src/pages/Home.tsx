@@ -153,7 +153,7 @@ export default function Home() {
             <span className="eyebrow">Welcome to Beauty Nails Spa</span>
             <GoldDivider className="mb-5 mt-3" />
             <h2 className="font-serif text-3xl text-charcoal sm:text-4xl lg:text-[2.6rem]">
-              A passion for beautiful nails
+              A Passion for Beautiful Nails
             </h2>
             <div className="mt-5 space-y-4 text-lg leading-relaxed text-foreground/90">
               <p>
@@ -198,7 +198,7 @@ export default function Home() {
         <Container>
           <SectionHeading
             eyebrow="What we do"
-            title="Services made for every occasion"
+            title="Services Made for Every Occasion"
             subtitle="Explore our most-loved treatments, then browse the full menu of manicures, pedicures and enhancements."
             align="center"
           />
@@ -220,7 +220,7 @@ export default function Home() {
         <Container>
           <SectionHeading
             eyebrow="Our work"
-            title="Freshly done at Beauty Nails Spa"
+            title="Freshly Done at Beauty Nails Spa"
             subtitle="A peek at recent sets from our Champaign studio. Every design is created in house by our team."
             align="center"
           />
@@ -248,7 +248,7 @@ export default function Home() {
       <Section>
         <Container className="grid gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-center">
           <div>
-            <SectionHeading eyebrow="Honest pricing" title="Luxury that stays approachable" />
+            <SectionHeading eyebrow="Honest pricing" title="Luxury That Stays Approachable" />
             <p className="mt-5 leading-relaxed text-foreground/90">
               Beautiful nails should not come with surprises. Here is a taste of our menu. You can always
               see the full list of services and prices, with no hidden fees.
@@ -273,7 +273,7 @@ export default function Home() {
         <Container>
           <SectionHeading
             eyebrow="Loved by our guests"
-            title="Kind words from Champaign County"
+            title="Kind Words From Champaign County"
             align="center"
           />
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -294,7 +294,7 @@ export default function Home() {
         <Container>
           <SectionHeading
             eyebrow="Proudly local"
-            title="Serving Champaign County and beyond"
+            title="Serving Champaign County and Beyond"
             subtitle="A convenient drive from across the area. Find your town below."
             align="center"
             light
@@ -317,7 +317,7 @@ export default function Home() {
       {/* FAQ */}
       <Section variant="cream">
         <Container className="max-w-3xl">
-          <SectionHeading eyebrow="Questions" title="Frequently asked questions" align="center" />
+          <SectionHeading eyebrow="Questions" title="Frequently Asked Questions" align="center" />
           <div className="mt-10">
             <FAQAccordion faqs={generalFaqs} />
           </div>
@@ -328,7 +328,7 @@ export default function Home() {
       <Section>
         <Container className="grid gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
-            <SectionHeading eyebrow="Visit us" title="Come say hello" />
+            <SectionHeading eyebrow="Visit us" title="Come Say Hello" />
             <ul className="mt-6 space-y-4">
               <li className="flex items-start gap-3">
                 <MapPinIcon width={20} height={20} className="mt-0.5 shrink-0 text-primary-dark" />
